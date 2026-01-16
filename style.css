@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h2 {
+    font-weight: bold;
+}
+
+/* ===== Hero / Jumbotron ===== */
+.jumbotron {
+    background: url('images/hero-bg.jpg') center/cover no-repeat;
+    color: #fff;
+    padding: 140px 0;
+    margin-bottom: 0;
+}
+
+/* ===== Cards ===== */
+.card {
+    border: none;
+    box-shadow: rgb(70, 70, 214);
+}
+
+.card .card-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* ===== Pricing Buttons ===== */
+.btn-outline-primary {
+    border-width: 2px;
+}
+
+/* ===== Footer Styling ===== */
+footer {
+    background: b;
+    color:black;
+    font-size: 0.9rem;
+}
